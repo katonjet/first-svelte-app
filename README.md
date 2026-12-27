@@ -16,6 +16,7 @@ npm run dev
 
 ### Changes made
 - Rewrite Javascript code in Typescript with self denfined validations
+- Add `#routes` import poinitng to `src/routes` path; See `packages.json` file
 - Move `remove.svg` (provided from the tutorial) from `routes` folder to `static` folder
 - Replace `use:` to address `action_deprecated` compiler warning; See [https://svelte.dev/docs/svelte/compiler-warnings#action_deprecated](https://svelte.dev/docs/svelte/compiler-warnings#action_deprecated) (as of 2026/12/22)
 
