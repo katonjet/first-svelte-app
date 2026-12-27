@@ -3,7 +3,7 @@ interface EmojiToError { //to prevent compiler errors
 }
 
 export const emojis: EmojiToError = {
-	404: '😔', //write any path name to see this
+	404: '🤷‍♂️', //write any path name to see this
 	420: '🫠',
 	500: '💥',
 };
