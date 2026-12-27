@@ -1,0 +1,1 @@
+<h1>You were redirected from <span style="font-weight: 700;">/redirect/a</span> to here!</h1>

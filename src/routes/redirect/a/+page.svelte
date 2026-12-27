@@ -1,0 +1,1 @@
+<p>You will be redirected from here to /redirect/b</p>
